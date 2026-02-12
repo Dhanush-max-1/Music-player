@@ -1,0 +1,75 @@
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+    }
+
+    .player {
+      background: white;
+      width: 280px;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .player img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .progress-box{
+        margin:15px 0 6px;
+        height:6px;
+        background:gray;
+        border-radius:10px;
+        overflow:hidden;
+    }
+
+.progress{
+    width:35%;
+    height:100%;
+    background:lightgreen;
+    transition:width 0.4s;
+}
+
+.player:hover .progress{
+   width:70%;
+}
+.time{
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-bottom: 12px;
+
+}
+
+    h2 {
+      margin: 10px 0 5px;
+    }
+
+    p {
+      margin: 0 0 15px;
+      color: gray;
+    }
+
+    button {
+      padding: 10px 14px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #667eea;
+      color: white;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #4c51bf;
+      transform: scale(1.1);
+    }
